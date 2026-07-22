@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋 I'm Mohamed Althaf Hussain
 
-<!--
-**althafhussain10/althafhussain10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Developer with 6+ years of experience building scalable web applications.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚛️ React
+🅰️ Angular
+🚀 Next.js
+📜 JavaScript
+📘 TypeScript
+🎨 Tailwind CSS
+🎯 Bootstrap
+🟢 Node.js
+🍃 MongoDB
+🐙 Git
+
+## Featured Projects
+
+### HotelCard
+React + Tailwind CSS + PHP + MySQL
+Hotel Booking Platform
+
+### HotelCard Extranet
+Angular + Bootstrap + Node.js + MongoDB
+
+### Nyha Elegance
+React Ecommerce Website
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/mohamed-althaf-hussain-832a8730b/
+Portfolio: https://althafportfolio2026.netlify.app/
+Email: althafhussain10@gmail.com
